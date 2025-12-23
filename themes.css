@@ -1,0 +1,109 @@
+/* ===== Page background ===== */
+.body-content {
+  background-color: #282c34;
+  background-image: url("https://raw.githubusercontent.com/httpjamesm/kagi-startpage-theme/main/assets/startpage-night.webp");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center bottom;
+}
+/* Dark overlay to unify Atom One Dark look */
+.body-content::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: rgba(40, 44, 52, 0.85);
+  pointer-events: none;
+  z-index: -1;
+}
+/* ===== Header ===== */
+.app-header.app-content-box {
+  background-color: #1c1f26;
+}
+/* ===== Center container ===== */
+.app-box-center {
+  background-color: #21252b;
+}
+/* ===== Search bar ===== */
+.search-input-container {
+  position: relative;
+  width: 100%;
+  color: #abb2bf;
+  background-color: #1e2228;
+  border-radius: 2rem !important;
+  border: 1px solid #343a46 !important;
+  transition: border 0.2s ease;
+  box-shadow: none;
+}
+.search-input-container:focus-within {
+  border-color: #61AFEF !important;
+}
+/* ===== Auto suggestions ===== */
+.auto_suggestions {
+  background-color: #21252b;
+  border: 1px solid #343a46 !important;
+}
+/* ===== Search result titles ===== */
+.__sri_title_link._0_sri_title_link._0_URL,
+.__srgi-title,
+.__srgi-title ._0_URL {
+  color: #61AFEF !important;
+}
+.__sri_title_link:hover,
+.__srgi-title:hover {
+  color: #7fc8ff !important;
+}
+/* ===== Visited result titles (Atom purple) ===== */
+.__sri_title_link:visited,
+.__srgi-title:visited {
+  color: #c678dd !important;
+}
+.__sri_title_link:visited:hover,
+.__srgi-title:visited:hover {
+  color: #d19aee !important;
+}
+/* ===== Domain/breadcrumb URLs ===== */
+.__sri_url,
+._0_URL {
+  color: #98C379 !important;
+}
+.__sri_url:visited,
+._0_URL:visited {
+  color: #98C379 !important;
+}
+/* ===== Wikipedia widget ===== */
+#wikipediaResults:has(div) {
+  border: 1px solid #3e4451;
+  border-radius: 10px;
+  padding: 0 1rem;
+  box-sizing: border-box;
+  height: fit-content;
+  background: #21252b;
+  color: #abb2bf;
+}
+/* ===== Info widgets ===== */
+.__ia-body,
+.widgetContent {
+  border: 1px solid #3e4451;
+  border-radius: 6px;
+  background: #21252b;
+  color: #abb2bf;
+  padding: 1rem;
+}
+/* ===== Remove clutter ===== */
+.header_links,
+._0_landing_filters,
+._0_land_cat_box,
+.land_adv_search_btn {
+  display: none !important;
+}
+/* ===== Chat footer ===== */
+.orb_chat_footer._0_orb_chat_footer {
+  background-color: transparent;
+}
+/* ===== General links ===== */
+a {
+  color: #61AFEF;
+}
+a:hover {
+  color: #7fc8ff;
+}
