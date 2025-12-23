@@ -1,7 +1,6 @@
 /* ===== Page background ===== */
 .body-content {
   background-color: #282c34;
-  background-image: url("https://raw.githubusercontent.com/httpjamesm/kagi-startpage-theme/main/assets/startpage-night.webp");
   background-size: cover;
   background-repeat: no-repeat;
   background-position: center bottom;
@@ -42,33 +41,49 @@
   background-color: #21252b;
   border: 1px solid #343a46 !important;
 }
-/* ===== Search result titles ===== */
+
+/* ================================================= */
+/* ===== LINKS & TITLES (UPDATED SECTIONS) ===== */
+/* ================================================= */
+
+/* 1. Base State (Blue) */
 .__sri_title_link._0_sri_title_link._0_URL,
 .__srgi-title,
 .__srgi-title ._0_URL {
-  color: #61AFEF !important;
+  color: #61AFEF !important; /* Atom Blue */
+  text-decoration: none !important;
+  border: none !important;
 }
+
+/* 2. Hover State (Purple for ALL links) */
+/* Increased specificity to ensure this overrides everything else */
 .__sri_title_link:hover,
-.__srgi-title:hover {
-  color: #7fc8ff !important;
+.__srgi-title:hover,
+.__sri_title_link._0_sri_title_link._0_URL:hover,
+.__srgi-title ._0_URL:hover {
+  color: #d19aee !important; /* Lighter Purple for hover */
+  text-decoration: none !important;
+  border: none !important;
 }
-/* ===== Visited result titles (Atom purple) ===== */
+
+/* 3. Visited State (Purple) */
+/* Increased specificity to ensure visited links stay purple */
 .__sri_title_link:visited,
-.__srgi-title:visited {
-  color: #c678dd !important;
+.__srgi-title:visited,
+.__sri_title_link._0_sri_title_link._0_URL:visited {
+  color: #c678dd !important; /* Darker Purple for visited */
 }
-.__sri_title_link:visited:hover,
-.__srgi-title:visited:hover {
-  color: #d19aee !important;
-}
+
+/* ================================================= */
+
 /* ===== Domain/breadcrumb URLs ===== */
 .__sri_url,
 ._0_URL {
-  color: #98C379 !important;
+  color: #e06c75 !important;
 }
 .__sri_url:visited,
 ._0_URL:visited {
-  color: #98C379 !important;
+  color: #e06c75 !important;
 }
 /* ===== Wikipedia widget ===== */
 #wikipediaResults:has(div) {
@@ -105,5 +120,5 @@ a {
   color: #61AFEF;
 }
 a:hover {
-  color: #7fc8ff;
+  color: #d19aee; /* Updated to Purple */
 }
